@@ -1,1 +1,36 @@
-# AI & Dev Retrospectives\n\nMy personal collection of AI-driven project retrospectives, debugging journals, and development insights.
+# AI & Dev Retrospectives | AI 与开发复盘日志
+
+欢迎来到我的个人开发与 AI 协作记录仓库。这里记录了我与各种 AI（如 Gemini, Kimi, MiniMax 等）共同解决复杂技术问题、搭建开发环境以及项目迭代过程中的实战复盘。
+
+## 🎯 仓库初衷 (Purpose)
+
+在 AI 驱动开发的时代，我们不仅在写代码，更在与 AI 协作。本仓库旨在：
+1.  **记录沉淀**：保留解决疑难杂症的“第一现场”记录，防止同样的坑踩第二次。
+2.  **知识共享**：如果你在搜索类似错误（如 OpenClaw Gateway 假死、Kimi API 兼容性等）时来到这里，希望这些复盘能为你提供现成的解决方案。
+3.  **模式总结**：分析 AI 在解决问题时的思路、误区以及如何更好地调教 AI。
+
+## 📖 如何使用 (How to Use)
+
+你可以通过以下方式探索本仓库：
+*   **按日期浏览**：文件名通常以日期开头（如 `2026-03-22-topic.md`）。
+*   **关键词搜索**：使用 GitHub 顶部的搜索框，输入报错信息或工具名（如 `OpenClaw`, `401`, `SSH`）来查找相关复盘。
+*   **标签/分类**：每个文档都会包含问题背景、根因分析、修复步骤和经验总结。
+
+## 🛠️ 已涵盖的主题 (Topics Covered)
+
+*   **AI 代理框架**: OpenClaw (Gateway 修复, 模型适配)
+*   **大模型 API**: Kimi (Moonshot), MiniMax, Gemini
+*   **基础设施**: Ubuntu Server 自动化运维, SSH 隧道配置
+*   **环境排查**: Node.js 权限问题, NPM 镜像加速
+
+## 🤝 交流与反馈 (Contact)
+
+如果你遇到了类似的问题，或者对某个解决方案有更好的建议，欢迎：
+*   **提交 Issue**：在本项目中开启一个 Issue 讨论。
+*   **联系我**：你可以通过 GitHub Profile 上的信息与我取得联系。
+
+> “每一个 Bug 都是一次进化的机会。” —— 记录，是为了更好地出发。
+
+---
+**Maintainer:** Neo
+**Last Updated:** 2026-03-22
